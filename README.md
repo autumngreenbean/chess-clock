@@ -1,9 +1,10 @@
-#KITTEN'S CHESS CLOCK PRELIMINARY DESIGNS
+# KITTEN'S CHESS CLOCK PRELIMINARY DESIGNS
 
-#REFERENCES
+## REFERENCES
 https://www.uscfsales.com/products/zmart-fun-ii-digital-chess-clock
+https://www.instructables.com/Custom-Electronic-Enclosures/
 
-#ENCLOSURE
+## ENCLOSURE
 https://www.thingiverse.com/thing:6010973
 
 #PCB
