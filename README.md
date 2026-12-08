@@ -3,14 +3,15 @@
 ## REFERENCES
 https://www.uscfsales.com/products/zmart-fun-ii-digital-chess-clock
 https://www.instructables.com/Custom-Electronic-Enclosures/
+*The display through the acrylic is EVERYTHING...!*
 
 ## ENCLOSURE
 https://www.thingiverse.com/thing:6010973
 
-#PCB
+# PCB
 transparent PCBs from PCBway 
 
-#HARDWARE DESIGN 
+# HARDWARE DESIGN 
 - Use JST connectors for the digit display
 - Small LEDs above each display
 - 1 child circuit board per led screen
@@ -18,5 +19,5 @@ transparent PCBs from PCBway
 - 1 ESP32 managing
 - mechanical switches (jade) transparent caps
 
-#FIRMWARE DESIGN
+# FIRMWARE DESIGN
 - Look into different modes/formats of play
