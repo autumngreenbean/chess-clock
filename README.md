@@ -2,7 +2,9 @@
 
 ## REFERENCES
 https://www.uscfsales.com/products/zmart-fun-ii-digital-chess-clock
+
 https://www.instructables.com/Custom-Electronic-Enclosures/
+
 *The display through the acrylic is EVERYTHING...!*
 
 ## ENCLOSURE
